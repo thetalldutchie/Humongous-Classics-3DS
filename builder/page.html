@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Humongous Classics · SD card builder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#282140;background:#ffcd53 radial-gradient(#f4b740 1.35px,transparent 1.5px) 0 0/19px 19px;font:16px/1.53 system-ui,sans-serif}
+main{width:min(972px,94%);margin:38px auto 55px}header,.row,.footer,.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{margin-bottom:20px;justify-content:space-between}header b{font-size:17px;letter-spacing:-.4px}header small{font-weight:750;background:#fff2b0;border-radius:20px;padding:5px 14px}
+mark{background:#4b2577;color:white;display:inline-block;padding:3px 11px;margin-right:8px;transform:rotate(-5deg);border-radius:8px;font-weight:900}section{border:3px solid #352052;border-radius:26px;background:#fffdf6;box-shadow:0 6px #63316b;overflow:hidden}
+.hero{background:#48266e;color:white;position:relative;padding:34px 5% 31px}.hero p{margin:8px 0 0;color:#f8edf7;max-width:560px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,5vw,45px);letter-spacing:-1.6px;line-height:1.13;font-weight:900}h2{font-size:20px;letter-spacing:-.6px}svg{width:125px;position:absolute;right:5%;top:24px;transform:rotate(8deg)}
+.grid{display:grid;grid-template-columns:1fr 315px}.area,aside{padding:27px 28px}aside{background:#fcf4da;border-left:1px solid #eadcbd}p,li{font-size:15px}p.sub{color:#665b73;font-size:14px;margin:6px 0 19px}ol{padding-left:20px;margin:14px 0 22px}li{margin:9px 0}li::marker{font-weight:900;color:#6b3493}
+button,.download{font:inherit;font-weight:750;font-size:14px;line-height:1.2;color:#fff;background:#582e84;border:2px solid #48216e;border-radius:13px;padding:12px 16px;box-shadow:0 3px #371952;cursor:pointer;text-decoration:none}
+button:focus-visible,.download:focus-visible,input:focus-visible{outline:3px solid #007084;outline-offset:3px}button:hover,.download:hover{filter:brightness(1.09)}button:active{transform:translateY(2px);box-shadow:none}button:disabled{opacity:.42;box-shadow:none;cursor:default}
+.primary{color:#3d2256;background:#ffd95e;border-color:#945300;box-shadow:0 3px #884780}.other{background:white;color:#492771;border-color:#bfadd0;box-shadow:0 3px #d8cce1}.tools{gap:12px;margin:18px 0}.tools button{flex-grow:1}.text{box-shadow:none;background:transparent;color:#65438a;text-decoration:underline;border:0;padding:5px}
+#list{max-height:430px;overflow:auto}#empty{text-align:center;border:2px dashed #dcc9a4;background:#fffaf0;color:#6b596b;border-radius:18px;padding:40px 18px;font-size:15px}#empty b{display:block;color:#48266e;margin:0 0 6px}.row{flex-wrap:nowrap;padding:11px 2px;border-top:1px solid #e8dfce;font-size:14px;cursor:pointer}.row b{font-size:14px;line-height:1.25;display:block}.row span{flex:1;min-width:0;overflow-wrap:anywhere}.row small{color:#6e627a}.row input{height:20px;width:20px;flex-shrink:0;accent-color:#63358e}
+.note{padding:13px 15px;border-radius:14px;margin-top:12px;background:#ffe8b7;color:#683a0f;font-size:14px;overflow-wrap:anywhere}.footer{border-top:1px solid #e2d7bf;padding:19px 28px 22px;background:#fffaf0;justify-content:space-between}.footer strong{display:block;letter-spacing:-.5px}#status{font-size:13px;color:#625473;overflow-wrap:anywhere}#out{flex:1;min-width:150px}#progress{width:100%;accent-color:#5c2886}#links{display:flex;flex-direction:column;gap:10px}#links:empty{display:none}.download{display:block;margin:10px 0 0;background:#096c62;border-color:#09564f;box-shadow:0 3px #003d38}
+code{font-size:13px;overflow-wrap:anywhere}aside code{color:#452566;font-weight:650}summary{cursor:pointer;font-size:14px;font-weight:bold}details{border-top:1px solid #dfcfad;padding:12px 0}details p{font-size:14px;padding-top:8px}footer{margin-top:19px;font-size:13px;text-align:center;color:#573346}body.drag section{outline:6px solid #126866}button[hidden],[hidden]{display:none}
+@media(max-width:800px){svg{display:none}.grid{grid-template-columns:auto}aside{border-left:0;border-top:1px solid #e2d7bf}.area,aside,.footer{padding:20px}main{margin-top:18px}.footer #out{min-width:100%}}
+</style></head>
+<body><main>
+<header><b><mark>HC</mark> Humongous Classics</b><small>3DS &nbsp; / &nbsp; v1.2 &nbsp; • &nbsp; Works offline</small></header>
+<section><div class="hero"><h1>Build your SD card</h1><p>Add all your games in one go. One launcher on your HOME Menu, one folder for each game you own.</p>
+<svg viewBox="0 0 124 120" aria-hidden="true"><path fill="#34204f" d="M23 14h59l21 22v73H23z" transform="rotate(-18 65 64)"/><path fill="#fff" d="M23 7h59l21 22v76H23z" transform="rotate(-18 65 64)"/><path d="M29 9h52l21 22v76H29z" fill="#ffcc47" stroke="#301f4b" stroke-width="4" stroke-linejoin="round"/><path stroke="#633772" stroke-width="6" d="M43 13v20m11-20v17m11-17v17m11-17v17"/><path fill="#fff7cf" d="M39 44h53v52H39z"/><path fill="#64368f" d="m52 82 7-24 23 14z"/></svg></div>
+<div class="grid"><div class="area"><h2>Choose your game files</h2><p class="sub">Use your own Windows copies. Nothing leaves your computer.</p>
+<div class="tools"><button id="addIso">+ Add ISO files</button><button class="other" id="addFolder">+ Add folder</button><button class="text" id="clear" disabled>Reset</button></div>
+<input id="iso" type="file" accept=".iso" multiple hidden><input id="folder" type="file" webkitdirectory multiple hidden>
+<div id="empty"><b>Drop one or more ISO files here</b>Already extracted your games? Choose the parent folder above.</div>
+<div id="list"></div><div id="notes" role="status"></div>
+</div><aside><h2>From disc to 3DS</h2>
+<ol><li>Install the <strong>Humongous Classics CIA</strong> once on your homebrew-enabled 3DS.</li>
+<li>Add a disc, several discs, or a folder of games. Check the titles you want.</li>
+<li>Build the ZIP and extract it. Merge <code>ScummGames</code> into the root of your SD card. Keep existing folders in place.</li>
+<li>Open Humongous Classics and press <strong>X</strong> to rescan.</li></ol>
+<details><summary>My disc has an installer</summary><p>The browser reads regular ISO 9660 and Joliet files. For an installer-only disc, choose the installed game directory or try the offline Inno helper included with the project.</p></details>
+<details><summary>Multiple languages or saves</summary><p>Each selected copy gets a separate folder. Give a new edition its own folder before copying if a name already exists on the SD card. Moving an existing installation can disconnect it from its saves.</p></details>
+</aside></div>
+<div class="footer"><div id="out"><strong id="summary">No games selected</strong><div id="status" role="status" aria-live="polite">Ready for your first game</div><progress id="progress" max="1" value="0" hidden></progress><div id="links"></div></div><button id="build" class="primary" disabled>Build SD card ZIP</button><button id="cancel" class="other" hidden>Cancel</button></div>
+</section><footer>Unofficial community project &nbsp;·&nbsp; No games included &nbsp;·&nbsp; ScummVM checks the edition and language on your 3DS</footer>
+</main>
+<script>/*DB*/</script>
+<script>/*CORE*/</script>
+<script>/*UI*/</script>
+</body></html>

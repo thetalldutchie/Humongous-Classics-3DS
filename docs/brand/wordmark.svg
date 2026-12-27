@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-labelledby="t">
+  <title id="t">Humongous Classics for Nintendo 3DS</title>
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe477"/><stop offset="1" stop-color="#ffac27"/></linearGradient>
+    <pattern id="stars" width="41" height="41" patternUnits="userSpaceOnUse"><path d="M12 5l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#df790b" fill-opacity=".29"/><circle cx="32" cy="33" r="2" fill="#fff3a7"/></pattern>
+  </defs>
+  <rect x="3" y="6" width="894" height="189" rx="31" fill="#522361"/>
+  <rect x="3" y="3" width="894" height="184" rx="30" fill="url(#sun)" stroke="#482052" stroke-width="5"/>
+  <rect x="7" y="8" width="886" height="174" rx="27" fill="url(#stars)"/>
+  <g stroke="#fff" stroke-width="5" stroke-linecap="round">
+    <g transform="translate(67 88) rotate(-13)"><rect x="-39" y="-62" width="78" height="124" rx="14" fill="#6935ac"/><path d="M9-26A27 27 0 1 0 21 19A28 28 0 0 1 9-26" fill="#ffdf53" stroke="none"/><path d="M14-15v12M8-9h12"/></g>
+    <g transform="translate(139 104) rotate(9)"><rect x="-39" y="-62" width="78" height="124" rx="14" fill="#075a77"/><path d="M8 9l15 18" stroke="#ffe46c" stroke-width="10"/><circle cx="-5" cy="-6" r="19" fill="#47d7dd"/></g>
+    <g transform="translate(756 102) rotate(-11)"><rect x="-39" y="-62" width="78" height="124" rx="14" fill="#2258bd"/><g fill="#36cedd"><circle cx="-9" cy="11" r="14"/><circle cx="11" cy="-13" r="10"/><circle cx="17" cy="12" r="4"/></g></g>
+    <g transform="translate(830 86) rotate(12)"><rect x="-39" y="-62" width="78" height="124" rx="14" fill="#247a5e"/><circle r="26" fill="#242b52"/><path d="M0-23V0L19 12M0 0l-19 12"/><circle r="8" fill="#ffe266" stroke="none"/></g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="900" text-anchor="middle" fill="#321b50">
+    <text x="450" y="74" font-size="54" letter-spacing="-2">HUMONGOUS</text>
+    <text x="450" y="132" font-size="69" letter-spacing="-3" fill="#fffef2" stroke="#321b50" stroke-width="9" stroke-linejoin="round" paint-order="stroke">CLASSICS</text>
+    <text x="450" y="166" font-size="17" letter-spacing="3">NINTENDO 3DS HOMEBREW</text>
+  </g>
+</svg>

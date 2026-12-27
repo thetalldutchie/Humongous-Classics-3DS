@@ -1,0 +1,20 @@
+--- a/makerom/src/user_settings.c
++++ b/makerom/src/user_settings.c
+@@ -1,5 +1,8 @@
+ #include "lib.h"
+ #include "version.h"
++enum { MAKEROM_APP_MAJOR = VER_MAJOR, MAKEROM_APP_MINOR = VER_MINOR };
++#undef VER_MAJOR
++#undef VER_MINOR
+ 
+ // Private Constants
+ static const u32 DEFAULT_STACK_SIZE = 0x1000;
+@@ -933,7 +936,7 @@
+ 
+ void DisplayBanner(void)
+ {
+-	printf("%s v%d.%d.%d (C) %s\n", APP_NAME, VER_MAJOR, VER_MINOR, VER_PATCH, AUTHORS);
++	printf("%s v%d.%d.%d (C) %s\n", APP_NAME, MAKEROM_APP_MAJOR, MAKEROM_APP_MINOR, VER_PATCH, AUTHORS);
+ 	printf("Built: %s %s\n\n", __TIME__, __DATE__);
+ }
+ 

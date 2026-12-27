@@ -1,0 +1,12 @@
+ja|ファイルが足りません|フォルダ全体をコピーしてから再検索してください。|ゲーム
+en|Missing game files|Copy the entire game folder, then scan again.|Game
+fr|Fichiers manquants|Copiez le dossier complet du jeu, puis relancez la recherche.|Jeu
+de|Spieldaten fehlen|Kopiere den gesamten Spielordner und starte die Suche erneut.|Spiel
+it|File mancanti|Copia tutta la cartella del gioco e ripeti la ricerca.|Gioco
+es|Faltan archivos|Copia la carpeta completa del juego y vuelve a buscar.|Juego
+zh|缺少游戏文件|请复制完整的游戏文件夹，然后重新搜索。|游戏
+ko|게임 파일 부족|게임 폴더 전체를 복사한 다음 다시 검색하세요.|게임
+nl|Spelbestanden ontbreken|Kopieer de hele spelmap en zoek opnieuw met X.|Spel
+pt|Faltam ficheiros|Copia a pasta completa do jogo e volta a pesquisar.|Jogo
+ru|Не хватает файлов|Скопируйте папку с игрой целиком и повторите поиск.|Игра
+tw|缺少遊戲檔案|請複製完整的遊戲資料夾，然後重新搜尋。|遊戲

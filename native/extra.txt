@@ -1,0 +1,12 @@
+ja|ドラッグ|文字の速さ|自動|もどす|空白|決定|サウンド|設定をもとに戻しますか？
+en|Drag mode|Text speed|Default|Reset settings|Space|Done|Sound|Restore default settings?
+fr|Glisser|Vitesse du texte|Défaut|Réinitialiser|Espace|Valider|Son|Rétablir les réglages par défaut ?
+de|Ziehen|Texttempo|Standard|Zurücksetzen|Leertaste|Fertig|Ton|Einstellungen zurücksetzen?
+it|Trascinamento|Velocità testo|Predefinito|Ripristina|Spazio|Fatto|Audio|Ripristinare le impostazioni?
+es|Arrastrar|Velocidad del texto|Predeterminado|Restablecer|Espacio|Listo|Sonido|¿Restaurar los ajustes?
+zh|拖动|文字速度|默认|重置设置|空格|完成|声音|要恢复默认设置吗？
+ko|드래그|문자 속도|기본값|초기화|스페이스|완료|소리|설정을 초기화할까요?
+nl|Slepen|Tekstsnelheid|Standaard|Herstellen|Spatie|Klaar|Geluid|Standaardinstellingen herstellen?
+pt|Arrastar|Velocidade do texto|Padrão|Repor definições|Espaço|Concluir|Som|Restaurar as definições?
+ru|Перетаскивание|Скорость текста|Стандарт|Сбросить|Пробел|Готово|Звук|Вернуть исходные настройки?
+tw|拖曳|文字速度|預設|還原設定|空格|完成|聲音|要還原預設設定嗎？

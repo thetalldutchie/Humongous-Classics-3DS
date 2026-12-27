@@ -1,0 +1,92 @@
+# id|language of copy|edition title|description
+pajama|nl|Pajama Sam in de helse jacht op de duistere nacht|Met een zaklamp en zijn rode cape gaat Sam de duisternis in zijn kast te lijf.
+pajama2|nl|Pajama Sam 2: Doe niet onder voor bliksem en donder|Sam belandt in de weerfabriek en zet per ongeluk het weer op zijn kop.
+pajama3|nl|Pajama Sam 3: Je bent wat je eet, ’t is maar dat je ’t weet|Op een eiland vol eten probeert Sam de vrede tussen de voedselgroepen te herstellen.
+spyfox|nl|Spy Fox: Operatie Melk Weg|Wie heeft alle melk gestolen? Spy Fox gaat undercover op een Grieks eiland.
+spyfox2|nl|Spy Fox in Operatie Robot-knop|Een gigantische robot bedreigt de wereldtentoonstelling. Tijd voor Spy Fox!
+freddi|nl|Freddi Fish en het verhaal van de verdwenen zeewierzaadjes|Duik met Freddi en Loebas de zee in en vind de verdwenen schatkist van oma.
+freddi2|nl|Freddi Fish 2: Het mysterie van de spoken op school|Wie spookt er op school rond en waar is al het speelgoed gebleven?
+freddi3|nl|Freddi Fish 3: De zaak van de gestolen trompetschelp|De trompetschelp is verdwenen. Help Freddi en Loebas de dader te vinden.
+freddi4|nl|Freddi Fish 4: De kidnapping in de Zilte Zee|Freddi volgt in het Wilde Westen het spoor van een verdwenen kudde.
+freddicove|nl|Freddi Fish 5: De zaak zeemonster|Een zeemonster jaagt iedereen de stuipen op het lijf. Freddi gaat op onderzoek uit.
+maze|nl|Freddi Fish en Loebas’ dolle doolhof|Zoek je weg door onderwaterdoolhoven en verzamel de schatten.
+water|nl|Freddi Fish en Loebas’ waterwerken|Schiet met Loebas de luchtbellen stuk voordat ze het wateroppervlak bereiken.
+puttzoo|nl|Putt-Putt redt de zoo|De dierentuin gaat zo open en de jonge dieren zijn zoek!
+putttime|nl|Putt-Putt: De reis door de tijd|Een tijdmachine schiet Pep en de spullen van Putt-Putt het verleden in.
+puttrace|nl|Putt-Putt: De Autostad 500|Maak Putt-Putt klaar voor de start en race naar de finish.
+puttcircus|nl|Putt-Putt in het circus|Help Putt-Putt om alle circusartiesten op tijd klaar te krijgen voor de show.
+dog|nl|Putt-Putt en Peps springparadijs|Laat Pep hoog springen en vang de lekkernijen.
+balloon|nl|Putt-Putt en Peps Ballon-O-Rama|Laat alle ballonnen knappen en vang Pep weer op.
+freddisfunshop|nl|Freddi Fish Knutselbox|Maak je eigen kaarten en versieringen met Freddi.
+socks|nl|Pajama Sam Sokkensoep|Help Sam om alle sokken bij elkaar te brengen.
+lost|nl|Pajama Sam: Verloren voorwerpen|Ga met Sam op zoek naar al zijn verdwenen spullen.
+farm|nl|Op de boerderij met Buzzy|Neem een kijkje in de stal en ontdek hoe de boerderij werkt.
+catalog|nl|Humongous Entertainment Catalogus|Bekijk de spellen uit de interactieve catalogus.
+pajama|fr|Sam Pyjam: Héros de la nuit|Avec sa lampe de poche, Sam explore le monde qui se cache dans son placard.
+pajama2|fr|Sam Pyjam 2: Héros météo|Aide Sam à remettre en marche les machines de la météo.
+pajama3|fr|Sam Pyjam 3: Héros du goûter|Sam doit réconcilier les habitants de l’île des aliments.
+freddi|fr|Marine Malice: Le mystère des graines d’algues|Explore les fonds marins à la recherche du coffre disparu.
+freddi2|fr|Marine Malice 2: Le mystère de l’école hantée|Qui se cache derrière le fantôme de l’école ?
+freddi3|fr|Marine Malice 3: Le mystère du coquillage volé|Retrouve le coquillage avant le début de la fête.
+freddi4|fr|Marine Malice 4: Le mystère du ranch aux cochons|Suis les traces du troupeau disparu dans le Far West.
+freddicove|fr|Marine Malice 5: Le mystère du monstre du lagon|Mène l’enquête sur l’étrange monstre du lagon.
+puttzoo|fr|Pouce-Pouce sauve le zoo|Retrouve les petits animaux avant l’ouverture du zoo.
+putttime|fr|Pouce-Pouce voyage dans le temps|Traverse les époques pour retrouver Pépin.
+puttrace|fr|Pouce-Pouce entre dans la course|Prépare la voiture et lance-toi sur la piste.
+puttcircus|fr|Pouce-Pouce découvre le cirque|Aide les artistes à préparer le spectacle.
+spyfox|fr|James Renard: Opération Milkshake|Pars en mission pour retrouver les réserves de lait.
+spyfox2|fr|Spy Fox 2 : Opération Robot-Expo|Arrête le robot géant caché à l’exposition universelle.
+spyozon|fr|Spy Fox 3 : Opération SOS Planète|Trouve le moyen de protéger la couche d’ozone.
+pajama|de|Pyjama Pit: Keine Angst im Dunkeln|Hilf Pit, mit seiner Taschenlampe die Dunkelheit zu finden.
+pajama2|de|Pyjama Sam 2: Donner und Blitz machen mir nix|Bringe mit Sam die Wetterfabrik wieder in Gang.
+pajama3|de|Pyjama Sam 3: Süßigkeiten kriegen Saures|Hilf Sam, die streitenden Lebensmittel zu versöhnen.
+freddi|de|Fritzi Fisch und der verschwundene Schatz|Suche mit Fritzi auf dem Meeresgrund nach der Schatztruhe.
+freddi2|de|Fritzi Fisch 2 und das Flossengespenst|Finde heraus, wer in der Schule spukt.
+freddi3|de|Fritzi Fisch 3: Der Fall der gestohlenen Trompetenschnecke|Wer hat die wertvolle Trompetenschnecke gestohlen?
+freddi4|de|Freddi Fisch und das Geheimnis der Salzwasserschlucht|Folge den Spuren der verschwundenen Herde.
+puttzoo|de|Töff-Töff rettet den Zoo|Finde die Tierkinder vor der Eröffnung des Zoos.
+putttime|de|Töff-Töff reist durch die Zeit|Finde Pep und die verschwundenen Gegenstände.
+puttrace|de|Töff-Töff und das große Rennen|Mach dich bereit für das große Rennen.
+puttcircus|de|Töff-Töff geht zum Zirkus|Hilf den Artisten vor der großen Vorstellung.
+spyfox|de|Spy Fox: Das Milchkartell|Ermittle auf einer griechischen Insel und rette die Milch.
+spyfox2|de|Spy Fox in Operation Robohund|Stoppe den Roboter auf der Weltausstellung.
+spyozon|de|Spy Fox 3: Alarm im Weltall|Rette die Ozonschicht vor einem gefährlichen Plan.
+balloon|de|Töff-Töff und Peppis Ballonspiel|Lass die Ballons platzen und fang Peppi auf, bevor er zu Boden fällt.
+dog|de|Putt-Putt and Pep’s Dog on a Stick|Spring mit Peppi über die Plattformen und sammle die Leckerbissen ein.
+catalog|de|Humongous Entertainment – Interaktiver Katalog|Entdecke die Spiele von Humongous Entertainment.
+catalog|fr|Catalogue interactif Humongous Entertainment|Découvre les jeux de Humongous Entertainment.
+socks|fr|Sam Pyjam : Chaussettes O’Matic|Aide Sam à régler sa machine pour trier les chaussettes.
+freddi4|it|Freddi Pesce: Il caso dei maialini con le pinne|Nel selvaggio West sottomarino è sparita una mandria. Segui le tracce con Freddi.
+pajama3|it|Pigiamino Sam: L’eroe della merenda|Gli abitanti dell’isola dei cibi litigano. Aiuta Sam a riportare la pace.
+puttrace|it|Gas-Gas entra in gara|Prepara Gas-Gas per la grande corsa e sfreccia sul circuito.
+spyfox2|it|Spy Fox: Missione cane-robot|Un enorme cane meccanico minaccia la fiera. Trova il modo di fermarlo.
+freddi|ja|フレディフィッシュ 「海草の種」紛失事件！|フレディとルーサーと一緒に、海草の種が入った宝箱を探そう。
+freddi2|ja|Freddi Fish 2: The Case of the Haunted Schoolhouse|学校におばけが現れた！ なくなったおもちゃの謎を解こう。
+freddi|nb|Freddi Fisk og de forsvunne sjøgressfrøene|Hjelp Freddi med å finne igjen bestemors skattekiste med sjøgressfrø.
+freddi|sv|Freddi Fisk och fallet med de försvunna sjögräsfröna|Hjälp Freddi och Linus att hitta mormors skattkista med sjögräsfrön.
+freddi|he|הדג שרצה להיות בלש|עזרו לפרדי וללותר למצוא את תיבת האוצר של סבתא ואת זרעי האצות.
+freddi3|he|פרדי הדג: פרשת הקונכייה הגנובה|הקונכייה נעלמה ממש לפני החגיגה. עזרו לפרדי לגלות מי לקח אותה.
+pajama2|he|פיג׳מה סם: רעמים וברקים|סם מגיע למפעל מזג האוויר וצריך לתקן את המכונות שהתקלקלו.
+puttcircus|he|פט־פט מצטרף לקרקס|המופע עומד להתחיל. עזרו לפט־פט להכין את הקרקס.
+airport|ru|Let’s Explore the Airport with Buzzy|Загляни вместе с Баззи в кабину пилота и узнай, как устроен аэропорт.
+farm|ru|Let’s Explore the Farm with Buzzy|Прогуляйся с Баззи по ферме и познакомься с её обитателями.
+balloon|ru|Бип-Бип и полёты на воздушных шариках|Лопай шарики и успей поймать щенка, пока он не упал.
+chase|ru|Spy Fox in Cheese Chase|Догоняй похитителя сыра на мотоцикле и объезжай препятствия.
+freddi|ru|Рыбка Фредди: Дело о морской капусте|Найди вместе с Фредди и Лютером сундук с семенами морской капусты.
+freddi2|ru|Рыбка Фредди 2: Дело о школьном призраке|У школьников пропадают игрушки. Неужели в этом виноват призрак?
+freddi3|ru|Рыбка Фредди 3: Дело о похищенной раковине|Перед самым праздником пропала раковина. Помоги Фредди найти вора.
+freddi4|ru|Рыбка Фредди 4: Дело о банде Солёного ущелья|На подводном Диком Западе пропало целое стадо. Куда ведут следы?
+freddicove|ru|Рыбка Фредди 5: Дело о чудовище из Коралловой бухты|Жителей бухты пугает чудовище. Фредди берётся за расследование.
+water|ru|Рыбка Фредди и тайна океана|Помоги Лютеру лопнуть пузырьки, пока они не достигли поверхности.
+lost|ru|Пижама Сэм: Потерянные вещи|Проведи Сэма по запутанным дорожкам и собери потерянные вещи.
+pajama|ru|Пижама Сэм: Когда на улице темно, без страха смотрим мы в окно|Сэм берёт фонарик и отправляется в шкаф на поиски Тьмы.
+pajama2|ru|Пижама Сэм: Зачем погоду не любить, её же можно починить!|Сэм случайно ломает машины на фабрике погоды. Помоги их починить.
+pajama3|ru|Пижама Сэм 3|Сэм попадает на остров, где поссорились продукты. Как их помирить?
+puttcircus|ru|Бип-Бип выступает в цирке|Артисты не готовы, а зрители уже ждут. Помоги Бип-Бипу спасти представление.
+puttmoon|ru|Бип-Бип на Луне|Бип-Бип оказался на Луне. Найди всё необходимое для полёта домой.
+puttrace|ru|Бип-Бип участвует в гонке|Подготовь машинку к старту и выходи на гоночную трассу.
+putttime|ru|Бип-Бип путешествует во времени|Отправляйся в прошлое на машине времени и найди пропавшего щенка.
+socks|ru|Pajama Sam’s Sock Works|Настрой машину Сэма так, чтобы каждый носок попал в нужную корзину.
+spyfox|ru|Агент Лис: Операция «Сухое молоко»|Агент отправляется на греческий остров, чтобы спасти запасы молока.
+spyfox2|ru|Агент Лис: Операция «Робопёс»|Найди выключатель огромного робота на Всемирной выставке.
+spyozon|ru|Агент Лис: Операция «Озон»|Помоги агенту Лису остановить злодейку и спасти озоновый слой.

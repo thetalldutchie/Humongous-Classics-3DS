@@ -1,0 +1,56 @@
+pajama|Sam packs a flashlight, a lunchbox and a red cape to go after Darkness in his closet.
+pajama2|A little accident at the weather factory has turned the forecast upside down.
+pajama3|Bring the food groups together for a peace conference on a very unusual island.
+lost|Find Sam’s missing toys in a series of tricky arcade challenges.
+socks|Flip switches and reroute conveyor belts to sort Sam’s runaway socks.
+pjgames|Pick a board game or a puzzle and play with Sam and his friends.
+samsfunshop|Design invitations, signs and paper projects with Pajama Sam.
+spyfox|Who stole the world’s milk? Go undercover on a Greek island with Spy Fox.
+spyfox2|Foil a giant robot plot before it ruins the World’s Fair.
+spyozon|Take to the skies to stop a dangerous plan to destroy the ozone layer.
+chase|Take the wheel and chase a runaway cheese thief across land and water.
+mustard|Pilot Spy Fox’s plane and put a stop to a villain’s mustard scheme.
+freddi|Dive beneath the waves with Freddi and Luther to recover Grandma’s missing treasure chest.
+freddi2|Is a ghost really haunting the schoolhouse? Follow the trail of missing toys.
+freddi3|Find the stolen conch shell in time to get the island festival underway.
+freddi4|Follow the trail of a missing herd in an underwater Wild West town.
+freddicove|Investigate the mysterious creature keeping the residents of Coral Cove away from their park.
+maze|Guide Freddi through underwater mazes and gather treasures along the way.
+water|Help Luther pop the bubbles before they reach the surface.
+freddisfunshop|Make cards, calendars and decorations with Freddi and Luther.
+puttputt|Get Putt-Putt ready for the big Cartown parade.
+puttmoon|Find a way back to Earth after a surprising trip into space.
+puttzoo|Find the missing baby animals before the zoo opens its gates.
+putttime|Travel through four different eras to bring Pep and the lost belongings home.
+puttcircus|Help the performers solve their problems before the show starts.
+puttrace|Get the car ready for the big race and take your place on the starting grid.
+dog|Bounce through colorful levels with Pep and collect treats.
+balloon|Bounce Pep into the air and pop the balloons before he comes back down.
+funpack|Choose a game from Putt-Putt’s collection of puzzles and activities.
+puttsfunshop|Turn Cartown artwork into your own colorful paper projects.
+activity|Solve puzzles and play a collection of games with Putt-Putt and Fatty Bear.
+fbear|Plan a surprise birthday party for Kayla while the house is asleep.
+fbpack|Play classic tabletop games and puzzles with Fatty Bear.
+brstorm|Fly through an obstacle course and collect balloons with Fatty Bear.
+airport|Go behind the scenes with Buzzy to see how an airport works.
+farm|Explore the barns and fields with Buzzy and find out how a farm works.
+jungle|Discover the animals and plants of a tropical jungle with Buzzy.
+baseball|Choose a neighborhood team, take the field and swing for a home run.
+baseball2001|Build your team from the neighborhood kids and their favorite baseball stars.
+baseball2003|Choose a ballpark, set a lineup and play your way through the season.
+basketball|Pick a squad and take the neighborhood kids to the basketball court.
+football|Call the plays and lead your team down the field for a touchdown.
+football2002|Draft your players, plan a strategy and play for the championship.
+soccer|Build a neighborhood soccer team and take on the opposition.
+soccermls|Team up with young soccer stars for a season in the backyard.
+soccer2004|Set your formation, pick a field and make a run at the cup.
+bluesabctime|Discover letters, sounds and new words with Blue and friends.
+blues123time|Play with numbers, shapes and patterns in Blue’s world.
+bluesbirthday|Follow Blue’s clues to help plan a very special birthday.
+bluestreasurehunt|Follow the clues on a treasure hunt with Blue.
+arttime|Explore color, shapes and crafts with Blue.
+readtime|Practice words and stories as you read along with Blue.
+thinkerk|Solve counting, matching and letter puzzles with Ben and Becky.
+thinker1|Explore words, numbers and science with the Big Thinkers twins.
+moonbase|Plan your base and launch equipment across the lunar surface in turn-based battles.
+catalog|Browse Humongous Entertainment’s interactive game catalog.
